@@ -1,0 +1,19 @@
+<script setup lang="ts">
+const menuItems =  [
+  { label: 'Home', to: '/' },
+  { label: 'About', to: '/about' },
+  { label: 'Services', to: '/services' },
+  { label: 'Contact', to: '/contact' },
+];
+</script>
+<template>
+  <header>
+    <nav>
+      <ul class="justify-center flex gap-4 text-lime-600 text-lg py-4">
+        <li v-for="item in menuItems" :key="item.label">
+          <a :href="item.to">{{ item.label }}</a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+</template>
