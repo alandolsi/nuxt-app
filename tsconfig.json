@@ -1,0 +1,22 @@
+{
+  // https://nuxt.com/docs/guide/concepts/typescript
+  "extends": "./.nuxt/tsconfig.json",
+  "compilerOptions": {
+    "moduleResolution": "node",
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["./*"],
+      "~/*": ["./*"]
+    },
+    "module": "ESNext",
+    "types": [
+      "@nuxt/types",
+      "@nuxtjs/laravel-echo",
+      "@nuxtjs/auth-next",
+      "@nuxtjs/tailwindcss",
+      "@nuxtjs/supabase",
+      "@nuxt/image",
+      "@nuxt/image-edge"
+    ]
+  },
+}
