@@ -3,6 +3,9 @@
     <!-- Hero Section -->
     <HeroSection />
 
+    <!-- Test Section -->
+    <TestSection />
+
     <!-- Features Section -->
     <FeaturesSection />
 
