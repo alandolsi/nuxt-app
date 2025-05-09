@@ -11,7 +11,7 @@ const menuItems =  [
     <nav>
       <ul class="justify-center flex gap-4 text-lime-600 text-lg py-4">
         <li v-for="item in menuItems" :key="item.label">
-          <a :href="item.to">{{ item.label }}</a>
+          <NuxtLink :to="item.to">{{ item.label }}</NuxtLink>
         </li>
       </ul>
     </nav>
