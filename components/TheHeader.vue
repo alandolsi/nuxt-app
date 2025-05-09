@@ -3,6 +3,7 @@ const menuItems =  [
   { label: 'Home', to: '/' },
   { label: 'About', to: '/about' },
   { label: 'Services', to: '/services' },
+  { label: 'Products', to: '/products' }, // Added Products link
   { label: 'Contact', to: '/contact' },
 ];
 </script>
