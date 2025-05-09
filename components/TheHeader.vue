@@ -7,7 +7,7 @@ const menuItems =  [
 ];
 </script>
 <template>
-  <header>
+  <header class="bg-gray-100">
     <nav>
       <ul class="justify-center flex gap-4 text-lime-600 text-lg py-4">
         <li v-for="item in menuItems" :key="item.label">
