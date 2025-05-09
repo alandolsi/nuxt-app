@@ -16,8 +16,13 @@ export default defineNuxtConfig({
     '@nuxt/scripts',
     '@nuxt/image',
     '@nuxt/icon',
-    '@nuxt/fonts'
+    '@nuxt/fonts',
+    ['@nuxtjs/sitemap', {
+      hostname: 'https://example.com', // TODO: Replace with your actual hostname
+      dynamicUrlsApi: '/api/_sitemap-urls',
+    }]
   ],
+
   app: {
     head: {
       title: 'Nuxt 3 + Pinia + Tailwind CSS',
