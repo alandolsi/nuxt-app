@@ -10,52 +10,14 @@
     <!-- Services Grid -->
     <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-10">
       <ServiceCard
-        image-src="https://picsum.photos/seed/serv1/600/400"
-        alt-text="Web Development Service"
-        title="Web Development"
-        description="Crafting beautiful, responsive, and high-performing websites tailored to your business needs. From e-commerce to portfolios."
-        button-bg-class="bg-blue-600"
-        button-hover-bg-class="hover:bg-blue-700"
-      />
-      <ServiceCard
-        image-src="https://picsum.photos/seed/serv2/600/400"
-        alt-text="Mobile App Development Service"
-        title="Mobile App Development"
-        description="Building intuitive and engaging mobile applications for iOS and Android platforms that captivate your users."
-        button-bg-class="bg-green-500"
-        button-hover-bg-class="hover:bg-green-600"
-      />
-      <ServiceCard
-        image-src="https://picsum.photos/seed/serv3/600/400"
-        alt-text="UI/UX Design Service"
-        title="UI/UX Design"
-        description="Creating user-centered designs that are both aesthetically pleasing and highly functional, ensuring a seamless user experience."
-        button-bg-class="bg-purple-600"
-        button-hover-bg-class="hover:bg-purple-700"
-      />
-      <ServiceCard
-        image-src="https://picsum.photos/seed/serv4/600/400"
-        alt-text="Digital Marketing Service"
-        title="Digital Marketing"
-        description="Boost your online presence with our comprehensive digital marketing strategies, including SEO, SMM, and content marketing."
-        button-bg-class="bg-yellow-500"
-        button-hover-bg-class="hover:bg-yellow-600"
-      />
-      <ServiceCard
-        image-src="https://picsum.photos/seed/serv5/600/400"
-        alt-text="Cloud Solutions Service"
-        title="Cloud Solutions"
-        description="Leverage the power of the cloud with our scalable and secure cloud computing services, including AWS, Azure, and Google Cloud."
-        button-bg-class="bg-red-500"
-        button-hover-bg-class="hover:bg-red-600"
-      />
-      <ServiceCard
-        image-src="https://picsum.photos/seed/serv6/600/400"
-        alt-text="IT Consulting Service"
-        title="IT Consulting"
-        description="Expert advice and strategic planning to optimize your IT infrastructure and drive business growth through technology."
-        button-bg-class="bg-indigo-500"
-        button-hover-bg-class="hover:bg-indigo-600"
+        v-for="service in services"
+        :key="service.title"
+        :image-src="service.imageSrc"
+        :alt-text="service.altText"
+        :title="service.title"
+        :description="service.description"
+        :button-bg-class="service.buttonBgClass"
+        :button-hover-bg-class="service.buttonHoverBgClass"
       />
     </div>
 
@@ -77,6 +39,57 @@
 
 <script setup lang="ts">
 // ServiceCard will be auto-imported by Nuxt
+
+const services = [
+  {
+    imageSrc: "https://picsum.photos/seed/serv1/600/400",
+    altText: "Web Development Service",
+    title: "Web Development",
+    description: "Crafting beautiful, responsive, and high-performing websites tailored to your business needs. From e-commerce to portfolios.",
+    buttonBgClass: "bg-blue-600",
+    buttonHoverBgClass: "hover:bg-blue-700"
+  },
+  {
+    imageSrc: "https://picsum.photos/seed/serv2/600/400",
+    altText: "Mobile App Development Service",
+    title: "Mobile App Development",
+    description: "Building intuitive and engaging mobile applications for iOS and Android platforms that captivate your users.",
+    buttonBgClass: "bg-green-500",
+    buttonHoverBgClass: "hover:bg-green-600"
+  },
+  {
+    imageSrc: "https://picsum.photos/seed/serv3/600/400",
+    altText: "UI/UX Design Service",
+    title: "UI/UX Design",
+    description: "Creating user-centered designs that are both aesthetically pleasing and highly functional, ensuring a seamless user experience.",
+    buttonBgClass: "bg-purple-600",
+    buttonHoverBgClass: "hover:bg-purple-700"
+  },
+  {
+    imageSrc: "https://picsum.photos/seed/serv4/600/400",
+    altText: "Digital Marketing Service",
+    title: "Digital Marketing",
+    description: "Boost your online presence with our comprehensive digital marketing strategies, including SEO, SMM, and content marketing.",
+    buttonBgClass: "bg-yellow-500",
+    buttonHoverBgClass: "hover:bg-yellow-600"
+  },
+  {
+    imageSrc: "https://picsum.photos/seed/serv5/600/400",
+    altText: "Cloud Solutions Service",
+    title: "Cloud Solutions",
+    description: "Leverage the power of the cloud with our scalable and secure cloud computing services, including AWS, Azure, and Google Cloud.",
+    buttonBgClass: "bg-red-500",
+    buttonHoverBgClass: "hover:bg-red-600"
+  },
+  {
+    imageSrc: "https://picsum.photos/seed/serv6/600/400",
+    altText: "IT Consulting Service",
+    title: "IT Consulting",
+    description: "Expert advice and strategic planning to optimize your IT infrastructure and drive business growth through technology.",
+    buttonBgClass: "bg-indigo-500",
+    buttonHoverBgClass: "hover:bg-indigo-600"
+  }
+];
 </script>
 
 <style scoped>
